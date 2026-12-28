@@ -1,7 +1,5 @@
 # Derpy
-On-device IPA installer.
-
-Works only with signed IPAs. 
+On-device encrypted IPA installer
 
 <img width="100" alt="${f}" src="https://github.com/user-attachments/assets/2f30b14b-ae46-4c40-aa23-9be34150cce3" />
 
